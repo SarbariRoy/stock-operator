@@ -1,5 +1,5 @@
 {
-  "computed_at": "2026-12-15",
+  "computed_at": "2026-12-16",
   "signals_analyzed": 15391,
   "target_pct": 6.0,
   "stop_pct": 7.0,
@@ -11,54 +11,54 @@
     {
       "lookback_days": 5,
       "signals": 15391,
-      "selection_score": 0.561103,
-      "top1_win_rate": 0.8051,
-      "top1_loss_rate": 0.1477,
-      "top1_edge": 0.6574,
+      "selection_score": 0.558753,
+      "top1_win_rate": 0.8041,
+      "top1_loss_rate": 0.1484,
+      "top1_edge": 0.6556,
       "threshold": 80,
-      "threshold_count": 1938,
-      "threshold_win_rate": 0.6357,
-      "threshold_loss_rate": 0.2534,
-      "threshold_edge": 0.3824
+      "threshold_count": 1932,
+      "threshold_win_rate": 0.6341,
+      "threshold_loss_rate": 0.2552,
+      "threshold_edge": 0.3789
     },
     {
       "lookback_days": 10,
       "signals": 15391,
-      "selection_score": 0.561103,
-      "top1_win_rate": 0.8051,
-      "top1_loss_rate": 0.1477,
-      "top1_edge": 0.6574,
+      "selection_score": 0.558753,
+      "top1_win_rate": 0.8041,
+      "top1_loss_rate": 0.1484,
+      "top1_edge": 0.6556,
       "threshold": 80,
-      "threshold_count": 1938,
-      "threshold_win_rate": 0.6357,
-      "threshold_loss_rate": 0.2534,
-      "threshold_edge": 0.3824
+      "threshold_count": 1932,
+      "threshold_win_rate": 0.6341,
+      "threshold_loss_rate": 0.2552,
+      "threshold_edge": 0.3789
     },
     {
       "lookback_days": 20,
       "signals": 15391,
-      "selection_score": 0.561103,
-      "top1_win_rate": 0.8051,
-      "top1_loss_rate": 0.1477,
-      "top1_edge": 0.6574,
+      "selection_score": 0.558753,
+      "top1_win_rate": 0.8041,
+      "top1_loss_rate": 0.1484,
+      "top1_edge": 0.6556,
       "threshold": 80,
-      "threshold_count": 1938,
-      "threshold_win_rate": 0.6357,
-      "threshold_loss_rate": 0.2534,
-      "threshold_edge": 0.3824
+      "threshold_count": 1932,
+      "threshold_win_rate": 0.6341,
+      "threshold_loss_rate": 0.2552,
+      "threshold_edge": 0.3789
     },
     {
       "lookback_days": 40,
       "signals": 15391,
-      "selection_score": 0.561103,
-      "top1_win_rate": 0.8051,
-      "top1_loss_rate": 0.1477,
-      "top1_edge": 0.6574,
+      "selection_score": 0.558753,
+      "top1_win_rate": 0.8041,
+      "top1_loss_rate": 0.1484,
+      "top1_edge": 0.6556,
       "threshold": 80,
-      "threshold_count": 1938,
-      "threshold_win_rate": 0.6357,
-      "threshold_loss_rate": 0.2534,
-      "threshold_edge": 0.3824
+      "threshold_count": 1932,
+      "threshold_win_rate": 0.6341,
+      "threshold_loss_rate": 0.2552,
+      "threshold_edge": 0.3789
     }
   ],
   "features": {
@@ -66,9 +66,9 @@
       "families": {
         "__global__": {
           "count": 15391,
-          "baseline_loss_rate": 0.2005,
+          "baseline_loss_rate": 0.2006,
           "baseline_win_rate": 0.7596,
-          "baseline_edge": 0.5591,
+          "baseline_edge": 0.559,
           "direction": "higher",
           "anchor_value": 1.0,
           "buckets": [
@@ -78,9 +78,9 @@
               "include_upper": false,
               "bucket_mid": 0.5,
               "count": 6790,
-              "loss_rate": 0.2021,
+              "loss_rate": 0.2022,
               "win_rate": 0.7605,
-              "edge": 0.5585,
+              "edge": 0.5583,
               "confidence": 1.0,
               "is_adverse_tail": false,
               "penalty": -0.0
@@ -115,9 +115,9 @@
         },
         "A": {
           "count": 5110,
-          "baseline_loss_rate": 0.1589,
+          "baseline_loss_rate": 0.1591,
           "baseline_win_rate": 0.7824,
-          "baseline_edge": 0.6235,
+          "baseline_edge": 0.6233,
           "direction": "higher",
           "anchor_value": 1.0,
           "buckets": [
@@ -127,9 +127,9 @@
               "include_upper": false,
               "bucket_mid": 0.5,
               "count": 2431,
-              "loss_rate": 0.1551,
+              "loss_rate": 0.1555,
               "win_rate": 0.7762,
-              "edge": 0.6211,
+              "edge": 0.6207,
               "confidence": 1.0,
               "is_adverse_tail": false,
               "penalty": -0.0
@@ -463,9 +463,9 @@
       "families": {
         "__global__": {
           "count": 15391,
-          "baseline_loss_rate": 0.2005,
+          "baseline_loss_rate": 0.2006,
           "baseline_win_rate": 0.7596,
-          "baseline_edge": 0.5591,
+          "baseline_edge": 0.559,
           "direction": "higher",
           "anchor_value": 0.2633,
           "buckets": [
@@ -514,9 +514,9 @@
               "include_upper": false,
               "bucket_mid": 1.74895,
               "count": 3076,
-              "loss_rate": 0.1749,
+              "loss_rate": 0.1752,
               "win_rate": 0.7539,
-              "edge": 0.579,
+              "edge": 0.5787,
               "confidence": 1.0,
               "is_adverse_tail": true,
               "penalty": -0.0
@@ -538,9 +538,9 @@
         },
         "A": {
           "count": 5110,
-          "baseline_loss_rate": 0.1589,
+          "baseline_loss_rate": 0.1591,
           "baseline_win_rate": 0.7824,
-          "baseline_edge": 0.6235,
+          "baseline_edge": 0.6233,
           "direction": "higher",
           "anchor_value": 1.88805,
           "buckets": [
@@ -563,9 +563,9 @@
               "include_upper": false,
               "bucket_mid": 1.09222,
               "count": 1022,
-              "loss_rate": 0.1595,
+              "loss_rate": 0.1605,
               "win_rate": 0.7613,
-              "edge": 0.6018,
+              "edge": 0.6008,
               "confidence": 1.0,
               "is_adverse_tail": false,
               "penalty": -0.0
@@ -1068,9 +1068,9 @@
       "families": {
         "__global__": {
           "count": 15391,
-          "baseline_loss_rate": 0.2005,
+          "baseline_loss_rate": 0.2006,
           "baseline_win_rate": 0.7596,
-          "baseline_edge": 0.5591,
+          "baseline_edge": 0.559,
           "direction": "higher",
           "anchor_value": 6.1013,
           "buckets": [
@@ -1119,9 +1119,9 @@
               "include_upper": false,
               "bucket_mid": 9.86355,
               "count": 3077,
-              "loss_rate": 0.1651,
+              "loss_rate": 0.1654,
               "win_rate": 0.7858,
-              "edge": 0.6207,
+              "edge": 0.6204,
               "confidence": 1.0,
               "is_adverse_tail": true,
               "penalty": -0.0
@@ -1143,9 +1143,9 @@
         },
         "A": {
           "count": 5110,
-          "baseline_loss_rate": 0.1589,
+          "baseline_loss_rate": 0.1591,
           "baseline_win_rate": 0.7824,
-          "baseline_edge": 0.6235,
+          "baseline_edge": 0.6233,
           "direction": "higher",
           "anchor_value": 10.2748,
           "buckets": [
@@ -1181,9 +1181,9 @@
               "include_upper": false,
               "bucket_mid": 10.42267,
               "count": 1022,
-              "loss_rate": 0.1605,
+              "loss_rate": 0.1614,
               "win_rate": 0.7857,
-              "edge": 0.6252,
+              "edge": 0.6243,
               "confidence": 1.0,
               "is_adverse_tail": true,
               "penalty": -0.0
@@ -1673,9 +1673,9 @@
       "families": {
         "__global__": {
           "count": 15391,
-          "baseline_loss_rate": 0.2005,
+          "baseline_loss_rate": 0.2006,
           "baseline_win_rate": 0.7596,
-          "baseline_edge": 0.5591,
+          "baseline_edge": 0.559,
           "direction": "higher",
           "anchor_value": 0.4313,
           "buckets": [
@@ -1737,9 +1737,9 @@
               "include_upper": true,
               "bucket_mid": 8.1125,
               "count": 3080,
-              "loss_rate": 0.1974,
+              "loss_rate": 0.1977,
               "win_rate": 0.7487,
-              "edge": 0.5513,
+              "edge": 0.551,
               "confidence": 1.0,
               "is_adverse_tail": true,
               "penalty": -0.0
@@ -1748,9 +1748,9 @@
         },
         "A": {
           "count": 5110,
-          "baseline_loss_rate": 0.1589,
+          "baseline_loss_rate": 0.1591,
           "baseline_win_rate": 0.7824,
-          "baseline_edge": 0.6235,
+          "baseline_edge": 0.6233,
           "direction": "higher",
           "anchor_value": 0.46615,
           "buckets": [
@@ -1812,9 +1812,9 @@
               "include_upper": true,
               "bucket_mid": 8.1366,
               "count": 1023,
-              "loss_rate": 0.175,
+              "loss_rate": 0.176,
               "win_rate": 0.7634,
-              "edge": 0.5885,
+              "edge": 0.5875,
               "confidence": 1.0,
               "is_adverse_tail": true,
               "penalty": -0.0
@@ -2278,9 +2278,9 @@
       "families": {
         "__global__": {
           "count": 15391,
-          "baseline_loss_rate": 0.2005,
+          "baseline_loss_rate": 0.2006,
           "baseline_win_rate": 0.7596,
-          "baseline_edge": 0.5591,
+          "baseline_edge": 0.559,
           "direction": "higher",
           "anchor_value": 1.4175,
           "buckets": [
@@ -2303,9 +2303,9 @@
               "include_upper": false,
               "bucket_mid": 1.1398,
               "count": 3079,
-              "loss_rate": 0.2108,
+              "loss_rate": 0.2111,
               "win_rate": 0.7506,
-              "edge": 0.5398,
+              "edge": 0.5395,
               "confidence": 1.0,
               "is_adverse_tail": false,
               "penalty": -0.0
@@ -2353,9 +2353,9 @@
         },
         "A": {
           "count": 5110,
-          "baseline_loss_rate": 0.1589,
+          "baseline_loss_rate": 0.1591,
           "baseline_win_rate": 0.7824,
-          "baseline_edge": 0.6235,
+          "baseline_edge": 0.6233,
           "direction": "higher",
           "anchor_value": 1.4944,
           "buckets": [
@@ -2378,9 +2378,9 @@
               "include_upper": false,
               "bucket_mid": 1.21566,
               "count": 1022,
-              "loss_rate": 0.1614,
+              "loss_rate": 0.1624,
               "win_rate": 0.772,
-              "edge": 0.6106,
+              "edge": 0.6096,
               "confidence": 1.0,
               "is_adverse_tail": false,
               "penalty": -0.0
@@ -2883,7 +2883,7 @@
       "families": {
         "__global__": {
           "count": 15297,
-          "baseline_loss_rate": 0.2003,
+          "baseline_loss_rate": 0.2004,
           "baseline_win_rate": 0.7596,
           "baseline_edge": 0.5593,
           "direction": "higher",
@@ -2921,9 +2921,9 @@
               "include_upper": false,
               "bucket_mid": 1.43117,
               "count": 3058,
-              "loss_rate": 0.1916,
+              "loss_rate": 0.192,
               "win_rate": 0.7704,
-              "edge": 0.5788,
+              "edge": 0.5785,
               "confidence": 1.0,
               "is_adverse_tail": true,
               "penalty": -0.0
@@ -2958,9 +2958,9 @@
         },
         "A": {
           "count": 5095,
-          "baseline_loss_rate": 0.1588,
+          "baseline_loss_rate": 0.159,
           "baseline_win_rate": 0.7823,
-          "baseline_edge": 0.6236,
+          "baseline_edge": 0.6234,
           "direction": "higher",
           "anchor_value": 1.5893,
           "buckets": [
@@ -2996,9 +2996,9 @@
               "include_upper": false,
               "bucket_mid": 1.60333,
               "count": 1019,
-              "loss_rate": 0.1325,
+              "loss_rate": 0.1335,
               "win_rate": 0.8086,
-              "edge": 0.6762,
+              "edge": 0.6752,
               "confidence": 1.0,
               "is_adverse_tail": true,
               "penalty": -0.0
@@ -3490,7 +3490,7 @@
           "count": 14920,
           "baseline_loss_rate": 0.1989,
           "baseline_win_rate": 0.7603,
-          "baseline_edge": 0.5614,
+          "baseline_edge": 0.5613,
           "direction": "higher",
           "anchor_value": 7.0499,
           "buckets": [
@@ -3539,9 +3539,9 @@
               "include_upper": false,
               "bucket_mid": 12.18981,
               "count": 2984,
-              "loss_rate": 0.1592,
+              "loss_rate": 0.1595,
               "win_rate": 0.7936,
-              "edge": 0.6344,
+              "edge": 0.634,
               "confidence": 1.0,
               "is_adverse_tail": true,
               "penalty": -0.0
@@ -3563,9 +3563,9 @@
         },
         "A": {
           "count": 5110,
-          "baseline_loss_rate": 0.1589,
+          "baseline_loss_rate": 0.1591,
           "baseline_win_rate": 0.7824,
-          "baseline_edge": 0.6235,
+          "baseline_edge": 0.6233,
           "direction": "higher",
           "anchor_value": 12.7746,
           "buckets": [
@@ -3601,9 +3601,9 @@
               "include_upper": false,
               "bucket_mid": 12.93409,
               "count": 1022,
-              "loss_rate": 0.1556,
+              "loss_rate": 0.1566,
               "win_rate": 0.7838,
-              "edge": 0.6282,
+              "edge": 0.6272,
               "confidence": 1.0,
               "is_adverse_tail": true,
               "penalty": -0.0
